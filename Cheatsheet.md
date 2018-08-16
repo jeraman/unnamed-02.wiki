@@ -3,10 +3,10 @@
 This cheatsheet is organized according to the following structure:
 * [State](#state);
 * [Task](#task);
-* [Transitions](#transitions);
 * [Blackboard](#blackboard);
     * [Visible](#visible);
     * [Hidden](#hidden);
+* [Transitions](#transitions);
 * [Tempo Window](#tempo-window);
 * [UI Buttons](#ui-buttons).
 
@@ -28,16 +28,6 @@ Individual action that can happen inside a state (e.g. sound generators, augment
 | Add new task | Move the mouse to a state name and right click on it |
 | Edit task | Click on a task. Different high level properties are available depending on the task type. |
 | Remove task | Move the mouse to a task and press the "-" key. |
-
-# Transitions
-A logical condition that—if met—leads to the transition from one state to another.
-
-| Action | Required interaction |
-| ------------- | ------------- |
-| Add new transition | Right click on the initial state and drag the transition towards the destination state. |
-| Edit transition | Click on a transition label and retype the new condition (needs to be a logical expression). |
-| Change priority | Click on the number on the side of the transition label and chose the new priority. |
-| Remove transition | Move the mouse to a transition label and press the "-" key. |
 
 # Blackboard
 A repository of memory values (i.e. variables) that can be used anywhere inside KeyStates. These can be either _visible_ or _hidden_.
@@ -73,6 +63,16 @@ The hidden blackboard variables are (in alphabetical order):
 | pcKey | Last key to be pressed on the computer keyboard (not the musical keyboard). |
 | pcKeyPressed | Shows if any key down on the computer keyboard (not the musical keyboard). |
 | seconds | Shows how many seconds have passed since execution started (from 0 to 60). |
+
+# Transitions
+A logical condition that—if met—leads to the transition from one state to another.
+
+| Action | Required interaction |
+| ------------- | ------------- |
+| Add new transition | Right click on the initial state and drag the transition towards the destination state. |
+| Edit transition | Click on a transition label and retype the new condition (needs to be a logical expression). |
+| Change priority | Click on the number on the side of the transition label and chose the new priority. |
+| Remove transition | Move the mouse to a transition label and press the "-" key. |
 
 # Tempo Window
 Provides tempo control for the user. Possible controls are:
