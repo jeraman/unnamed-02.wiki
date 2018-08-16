@@ -62,6 +62,7 @@ The hidden blackboard variables are (in alphabetical order):
 
 | Name | Description |
 | ------------- | ------------- |
+| from 'cc1' to 'cc12' | Stores values of MIDI control changes (CC) messages. |
 | chord | Stores the last chord played on the musical keyboard. |
 | interval | Stores the last interval played on the musical keyboard. |
 | minutes |Shows how many minutes have passed since execution started (from 0 to 60). |
@@ -83,7 +84,6 @@ Provides tempo control for the user. Possible controls are:
 | Metronome | Enables/disables the sound of a metronome. |
 | keyReleased | Shows if there is all keys are released on the musical keyboard. |
 | numKeyPresses | Stores how many keys are currently down on the musicla keyboard. |
-| cc1 to cc12 | Stores values of MIDI control change (CC) messages. |
 
 # UI Buttons
 Meta actions related to the flow of the state machine:
