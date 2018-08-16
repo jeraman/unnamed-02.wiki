@@ -1,14 +1,16 @@
-This cheatsheet is organized according to functionalities available for each data structure as follows:
-* [State](##State);
-* [Task](##Task);
-* [Connections](##Connections);
-* [Blackboard](##Blackboard);
-* [Tempo Window](##Tempo -Window);
-* [UI Buttons](##UI-Buttons).
+This cheatsheet is organized according to the following structure:
+* [State](#State);
+* [Task](#Task);
+* [Connections](#Connections);
+* [Blackboard](#Blackboard);
+* [Tempo Window](#Tempo-Window);
+* [UI Buttons](#UI-Buttons).
+
+These elements are represented in KeyState's interface as follows:
 
 ![](https://github.com/jeraman/unnamed-02/blob/master/assets/interface-components.png)
 
-## State
+# State
 Abstract entity that represents one particular configuration of the keyboard. Possible functionalities include:
 
 | Action | Required interaction |
@@ -18,7 +20,7 @@ Abstract entity that represents one particular configuration of the keyboard. Po
 | Move state | Drag the state using the mouse.|
 | Remove state | Move the mouse to a state and press the "-" key. |
 
-## Task
+# Task
 Individual action that can happen inside a state (e.g. sound generators, augmenters, effects). Tasks are manipulated as follows:
 
 | Action | Required interaction |
@@ -27,7 +29,7 @@ Individual action that can happen inside a state (e.g. sound generators, augment
 | Edit task | Click on a task. Different high level properties are available depending on the task type. |
 | Remove task | Move the mouse to a task and press the "-" key. |
 
-## Connections
+# Connections
 A logical condition that—if met—leads to the transition from one state to another.
 
 | Action | Required interaction |
@@ -37,7 +39,7 @@ A logical condition that—if met—leads to the transition from one state to an
 | Change priority | Click on the number on the side of the connection label and chose the new priority. |
 | Remove connection | Move the mouse to a connection label and press the "-" key. |
 
-## UI Buttons
+# UI Buttons
 Meta actions related to the flow of the state machine:
 
 | Button | Description |
@@ -47,7 +49,7 @@ Meta actions related to the flow of the state machine:
 | Save | Saves the current state machine to a file. |
 | Load | Loads a state machine from file. |
 
-## Blackboard
+# Blackboard
 A repository of memory values (i.e. variables) that can be used anywhere inside KeyStates. 
 
 The visible blackboard variables are (in alphabetical order):
@@ -78,7 +80,7 @@ The hidden blackboard variables are:
 | playing | Shows in musical terms what is being currently played on the keyboard (eg. a note? a chord?). |
 | time | Shows how much time has been passed since play button has been pressed. |
 
-## Tempo Window
+# Tempo Window
 Provides tempo control for the user. Possible controls are:
 
 | Name | Description |
