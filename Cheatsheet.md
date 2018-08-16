@@ -1,10 +1,10 @@
 This cheatsheet is organized according to the following structure:
-* [State](#State);
-* [Task](#Task);
-* [Connections](#Connections);
-* [Blackboard](#Blackboard);
-* [Tempo Window](#Tempo-Window);
-* [UI Buttons](#UI-Buttons).
+* [State](#state);
+* [Task](#task);
+* [Connections](#connections);
+* [Blackboard](#blackboard);
+* [Tempo Window](#tempo-window);
+* [UI Buttons](#ui-buttons).
 
 These elements are represented in KeyState's interface as follows:
 
@@ -38,16 +38,6 @@ A logical condition that—if met—leads to the transition from one state to an
 | Edit connection | Click on a connection label and retype the new condition (needs to be a logical expression). |
 | Change priority | Click on the number on the side of the connection label and chose the new priority. |
 | Remove connection | Move the mouse to a connection label and press the "-" key. |
-
-# UI Buttons
-Meta actions related to the flow of the state machine:
-
-| Button | Description |
-| ------------- | ------------- |
-| Play | Executes the current state machine. |
-| Stops| Stops the execution of the state machine. |
-| Save | Saves the current state machine to a file. |
-| Load | Loads a state machine from file. |
 
 # Blackboard
 A repository of memory values (i.e. variables) that can be used anywhere inside KeyStates. 
@@ -90,3 +80,13 @@ Provides tempo control for the user. Possible controls are:
 | Signature | Allows users to change the time signature of the current patch. |
 | BPM | Allows users to change the Beats Per Minute (BPM) of the current patch. |
 | Metronome | Enables/disables the sound of a metronome. |
+
+# UI Buttons
+Meta actions related to the flow of the state machine:
+
+| Button | Description |
+| ------------- | ------------- |
+| Play | Executes the current state machine. |
+| Stops| Stops the execution of the state machine. |
+| Save | Saves the current state machine to a file. |
+| Load | Loads a state machine from file. |
