@@ -1,7 +1,5 @@
 This cheatsheet is organized according to functionalities available for each data structure as follows:
 
-![image](screenshot.jpg)
-
 ## State
 Abstract entity that represents one particular configuration of the keyboard. Possible functionalities include:
 
@@ -14,6 +12,7 @@ Abstract entity that represents one particular configuration of the keyboard. Po
 
 ## Task
 Individual action that can happen inside a state (e.g. sound generators, augmenters, effects). Tasks are manipulated as follows:
+
 | Action | Required interaction |
 | ------------- | ------------- |
 | Add new task | Move the mouse to a state name and right click on it |
