@@ -3,7 +3,7 @@
 This cheatsheet is organized according to the following structure:
 * [State](#state);
 * [Task](#task);
-* [Connections](#connections);
+* [Transitions](#transitions);
 * [Blackboard](#blackboard);
     * [Visible](#visible);
     * [Hidden](#hidden);
@@ -29,15 +29,15 @@ Individual action that can happen inside a state (e.g. sound generators, augment
 | Edit task | Click on a task. Different high level properties are available depending on the task type. |
 | Remove task | Move the mouse to a task and press the "-" key. |
 
-# Connections
+# Transitions
 A logical condition that—if met—leads to the transition from one state to another.
 
 | Action | Required interaction |
 | ------------- | ------------- |
-| Add new connection | Right click on the initial state and drag the connection towards the destination state. |
-| Edit connection | Click on a connection label and retype the new condition (needs to be a logical expression). |
-| Change priority | Click on the number on the side of the connection label and chose the new priority. |
-| Remove connection | Move the mouse to a connection label and press the "-" key. |
+| Add new transition | Right click on the initial state and drag the transition towards the destination state. |
+| Edit transition | Click on a transition label and retype the new condition (needs to be a logical expression). |
+| Change priority | Click on the number on the side of the transition label and chose the new priority. |
+| Remove transition | Move the mouse to a transition label and press the "-" key. |
 
 # Blackboard
 A repository of memory values (i.e. variables) that can be used anywhere inside KeyStates. These can be either _visible_ or _hidden_.
