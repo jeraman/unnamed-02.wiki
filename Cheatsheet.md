@@ -62,12 +62,14 @@ The hidden blackboard variables are (in alphabetical order):
 
 | Name | Description |
 | ------------- | ------------- |
-| from 'cc1' to 'cc12' | Stores values of MIDI control changes (CC) messages. |
+| 'cc1' to 'cc12' | Stores values of MIDI control changes (CC) messages. |
 | chord | Stores the last chord played on the musical keyboard. |
 | interval | Stores the last interval played on the musical keyboard. |
+| keyReleased | Shows if there is all keys are released on the musical keyboard. |
 | minutes |Shows how many minutes have passed since execution started (from 0 to 60). |
 | mousePressed | Shows if any mouse button is currently down. |
 | note | Stores the last note played on the musical keyboard. |
+| numKeyPresses | Stores how many keys are currently down on the musical keyboard. |
 | pcKey | Last key to be pressed on the computer keyboard (not the musical keyboard). |
 | pcKeyPressed | Shows if any key down on the computer keyboard (not the musical keyboard). |
 | seconds | Shows how many seconds have passed since execution started (from 0 to 60). |
@@ -82,8 +84,6 @@ Provides tempo control for the user. Possible controls are:
 | Signature | Allows users to change the time signature of the current patch. |
 | BPM | Allows users to change the Beats Per Minute (BPM) of the current patch. |
 | Metronome | Enables/disables the sound of a metronome. |
-| keyReleased | Shows if there is all keys are released on the musical keyboard. |
-| numKeyPresses | Stores how many keys are currently down on the musicla keyboard. |
 
 # UI Buttons
 Meta actions related to the flow of the state machine:
