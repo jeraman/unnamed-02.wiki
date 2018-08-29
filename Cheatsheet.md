@@ -10,6 +10,15 @@ This cheatsheet is organized according to the following structure:
 * [Tempo Window](#tempo-window);
 * [UI Buttons](#ui-buttons).
 
+In case you need further help, we have prepared [five video tutorials](https://www.youtube.com/watch?v=KFbYJglFdVA&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv) detailing different functionalities of our prototype. They are available on:
+* [Tutorial 1: Getting started!](https://www.youtube.com/watch?v=KFbYJglFdVA&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv)
+* [Tutorial 2: Tasks](https://www.youtube.com/watch?v=V-bdST6PN4I&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv&index=2)
+* [Tutorial 3: The Blackboard](https://www.youtube.com/watch?v=rVEK4iP4Kmo&index=3&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv)
+* [Tutorial 4: Transitions](https://www.youtube.com/watch?v=-hQYRDUVzsM&index=4&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv)
+* [Tutorial 5: Meta tasks](https://www.youtube.com/watch?v=NULiXKwJn_M&index=5&list=PLtFNFbFuSLHGUVVX1v8A8FYhaTdlSDEcv).
+
+Finally, if you have any specific question, do not hesitate to shoot me an email!
+
 # State
 Abstract entity that represents one particular configuration of the keyboard. Possible functionalities include:
 
